@@ -1,0 +1,8 @@
+{
+  "name": "Remix: SoapZyme",
+  "description": "Digitalisasi Projek Inovasi SoapZyme - Sabun buku mesra alam berasaskan sisa organik (Eco-Enzim) oleh SK Brumas, Tawau di bawah tema SDG 12.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
